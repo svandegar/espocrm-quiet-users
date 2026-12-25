@@ -1,0 +1,9 @@
+{
+    "name": "Quiet Users",
+    "description": "Keeps actions of chosen users, such as API users, from raising unread notifications.",
+    "version": "1.0.0",
+    "acceptableVersions": [">=10.1.0"],
+    "php": [">=8.3"],
+    "releaseDate": "2026-12-25",
+    "author": "Séraphin Vandegar"
+}
